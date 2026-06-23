@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="indoorspace interiors - Premium interior design services, modular kitchens, luxury bedrooms, false ceiling designs, and custom home transformations.">
+    <title>indoorspace interiors | Premium Interior Design & Home Decor Solutions</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo-link" id="logoLink">
+                <img src="assets/BG Logo.webp" alt="indoorspace interiors logo" class="logo-img" id="navLogo">
+                <span class="logo-text">indoorspace</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-item active">Home</a></li>
+                    <li class="dropdown-trigger">
+                        <a href="#services" class="nav-item">Design Services <i class="fa-solid fa-chevron-down nav-chevron"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#gallery?filter=kitchen"><i class="fa-solid fa-kitchen-set"></i> Modular Kitchens</a></li>
+                            <li><a href="#gallery?filter=living"><i class="fa-solid fa-couch"></i> Living Rooms</a></li>
+                            <li><a href="#gallery?filter=bedroom"><i class="fa-solid fa-bed"></i> Bedrooms</a></li>
+                            <li><a href="#gallery?filter=dining"><i class="fa-solid fa-utensils"></i> Dining Spaces</a></li>
+                            <li><a href="#gallery?filter=pooja"><i class="fa-solid fa-om"></i> Pooja Units</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#magazine" class="nav-item">Magazine</a></li>
+                    <li><a href="#gallery" class="nav-item">Portfolio</a></li>
+                    <li><a href="#tours" class="nav-item">Video Tours</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#consultation" class="btn btn-primary btn-nav">Book Free Consultation</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-bg-video">
+            <video autoplay loop muted playsinline id="heroVideo">
+                <source src="assets/Full Video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <span class="hero-tagline scroll-reveal">LUXURY INTERIOR DESIGNERS</span>
+            <h1 class="hero-title scroll-reveal">Where Spaces <br><span class="italic-serif">Meet Soul</span></h1>
+            <p class="hero-subtitle scroll-reveal">Transforming ordinary houses into bespoke sanctuaries. Discover award-winning modular kitchens, personalized rooms, and custom false ceiling design ideas.</p>
+            <div class="hero-buttons scroll-reveal">
+                <a href="#consultation" class="btn btn-primary btn-lg">Start Your Design Journey</a>
+                <a href="#tours" class="btn btn-secondary btn-lg"><i class="fa-solid fa-circle-play"></i> Watch Video Tours</a>
+            </div>
+        </div>
+
+        <div class="hero-scroll-indicator">
+            <span class="scroll-mouse"><span class="wheel"></span></span>
+            <span class="scroll-text">Scroll to Explore</span>
+        </div>
+    </section>
+
+    <!-- Design Categories (Magazine Section) -->
+    <section class="magazine-section" id="magazine">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">INSPIRATION HUB</span>
+                <h2 class="section-title">Design Ideas & <span class="italic-serif">Trends</span></h2>
+                <p class="section-desc">Browse through our editorial guides on functional aesthetics, luxury design tips, and latest trends compiled by our expert architects.</p>
+            </div>
+
+            <!-- Categories Grid / Navigation -->
+            <div class="magazine-categories">
+                <button class="category-pill active" data-category="all">All Trends</button>
+                <button class="category-pill" data-category="ceiling">Ceiling Designs</button>
+                <button class="category-pill" data-category="kitchen">Modular Kitchens</button>
+                <button class="category-pill" data-category="living">Living Rooms</button>
+                <button class="category-pill" data-category="bedroom">Bedrooms</button>
+                <button class="category-pill" data-category="pooja">Pooja Units</button>
+            </div>
+
+            <!-- Magazine Article Cards Grid -->
+            <div class="magazine-grid" id="magazineGrid">
+                
+                <!-- Card 1 (Ceiling) -->
+                <article class="magazine-card" data-category="ceiling">
+                    <div class="card-img-wrapper">
+                        <img src="assets/Wall pic.webp" alt="Modern False Ceiling Design" class="card-img">
+                        <span class="card-tag">Ceiling Design</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title"><a href="#details-modal" class="modal-trigger" data-detail="ceiling-guide">10 Exquisite False Ceiling Designs to Elevate Your Living Room</a></h3>
+                        <p class="card-excerpt">Learn how recessed warm lighting, wood paneling accents, and architectural layers can visually expand your ceiling height and add geometric depth.</p>
+                        <div class="card-footer">
+                            <span class="read-time"><i class="fa-regular fa-clock"></i> 5 min read</span>
+                            <a href="#details-modal" class="card-link modal-trigger" data-detail="ceiling-guide">Read Article <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2 (Kitchen) -->
+                <article class="magazine-card" data-category="kitchen">
+                    <div class="card-img-wrapper">
+                        <img src="assets/modular Kitchen.webp" alt="Luxury Modular Kitchen Layout" class="card-img">
+                        <span class="card-tag">Modular Kitchen</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title"><a href="#details-modal" class="modal-trigger" data-detail="kitchen-guide">Ergonomic Modular Kitchens: Form and Function Combined</a></h3>
+                        <p class="card-excerpt">Discover layout planning, from the golden work triangle rules to premium acrylic finishes and smart pull-out pantries that maximize corner storage.</p>
+                        <div class="card-footer">
+                            <span class="read-time"><i class="fa-regular fa-clock"></i> 6 min read</span>
+                            <a href="#details-modal" class="card-link modal-trigger" data-detail="kitchen-guide">Read Article <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3 (Bedroom) -->
+                <article class="magazine-card" data-category="bedroom">
+                    <div class="card-img-wrapper">
+                        <img src="assets/Bedroom.webp" alt="Cozy Modern Bedroom Design" class="card-img">
+                        <span class="card-tag">Bedroom</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title"><a href="#details-modal" class="modal-trigger" data-detail="bedroom-guide">Quiet Luxury: Styling a Serene & Cozy Bedroom Haven</a></h3>
+                        <p class="card-excerpt">How to select harmonious palettes, textured wallpapers, ambient reading lights, and custom wardrobes with profile glass doors for a high-end feel.</p>
+                        <div class="card-footer">
+                            <span class="read-time"><i class="fa-regular fa-clock"></i> 4 min read</span>
+                            <a href="#details-modal" class="card-link modal-trigger" data-detail="bedroom-guide">Read Article <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 4 (Living Room) -->
+                <article class="magazine-card" data-category="living">
+                    <div class="card-img-wrapper">
+                        <img src="assets/Living Room.webp" alt="Spacious Living Room Interiors" class="card-img">
+                        <span class="card-tag">Living Room</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title"><a href="#details-modal" class="modal-trigger" data-detail="living-guide">Modern Open-Concept Living Rooms: Layout Ideas</a></h3>
+                        <p class="card-excerpt">Explore layouts that blend living, viewing, and socialization zones smoothly with custom accent dividers and integrated multimedia consoles.</p>
+                        <div class="card-footer">
+                            <span class="read-time"><i class="fa-regular fa-clock"></i> 5 min read</span>
+                            <a href="#details-modal" class="card-link modal-trigger" data-detail="living-guide">Read Article <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 5 (Pooja Unit) -->
+                <article class="magazine-card" data-category="pooja">
+                    <div class="card-img-wrapper">
+                        <img src="assets/Pooja Unit.webp" alt="Traditional yet Modern Pooja Mandir" class="card-img">
+                        <span class="card-tag">Pooja Units</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title"><a href="#details-modal" class="modal-trigger" data-detail="pooja-guide">Bespoke Pooja Rooms: Blending Spiritual Calm with Modern Decor</a></h3>
+                        <p class="card-excerpt">Incorporate intricate CNC wooden jaali patterns, back-lit marble slabs, and storage drawer designs for prayer items into compact urban flats.</p>
+                        <div class="card-footer">
+                            <span class="read-time"><i class="fa-regular fa-clock"></i> 3 min read</span>
+                            <a href="#details-modal" class="card-link modal-trigger" data-detail="pooja-guide">Read Article <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 6 (Dining Room) -->
+                <article class="magazine-card" data-category="dining">
+                    <div class="card-img-wrapper">
+                        <img src="assets/Dinning.webp" alt="Elegant Dining Area Set" class="card-img">
+                        <span class="card-tag">Dining Room</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title"><a href="#details-modal" class="modal-trigger" data-detail="dining-guide">Setting the Mood: Elegant Dining Spaces for Intimate Feasts</a></h3>
+                        <p class="card-excerpt">From statement lighting and bespoke bar units to selecting the perfect dining table materials like Italian marble or warm solid teakwood.</p>
+                        <div class="card-footer">
+                            <span class="read-time"><i class="fa-regular fa-clock"></i> 4 min read</span>
+                            <a href="#details-modal" class="card-link modal-trigger" data-detail="dining-guide">Read Article <i class="fa-solid fa-arrow-right-long"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Dynamic Video Showcase (Netflix style walkthrough dashboard) -->
+    <section class="video-tours-section" id="tours">
+        <div class="container-full">
+            <div class="video-section-header">
+                <span class="section-subtitle invert">VIRTUAL WALKTHROUGHS</span>
+                <h2 class="section-title text-white">Experience Our Homes in <span class="italic-serif text-gold">Motion</span></h2>
+                <p class="section-desc text-gray">Nothing captures the spatial harmony, build quality, and custom detailing like a real walkthrough video. Click a tour below to play.</p>
+            </div>
+
+            <div class="video-showcase-layout">
+                <!-- Main Active Player -->
+                <div class="main-video-player-container">
+                    <div class="video-player-wrapper">
+                        <video id="showcasePlayer" controls controlsList="nodownload" poster="assets/Living Room.webp">
+                            <source src="assets/Full Video.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="video-custom-overlay" id="videoOverlay">
+                            <div class="play-circle-btn" id="overlayPlayBtn">
+                                <i class="fa-solid fa-play"></i>
+                            </div>
+                            <span class="overlay-video-title">Full Home Design Walkthrough</span>
+                        </div>
+                    </div>
+                    <div class="main-video-info">
+                        <h3 id="currentVideoTitle" class="video-title">Full Home Design Walkthrough</h3>
+                        <p id="currentVideoDesc" class="video-description">A complete virtual tour showing seamless cohesion across the foyer, living area, partition design, luxury false ceiling with cove lighting, custom modular kitchen, and modern wardrobes in the bedrooms.</p>
+                    </div>
+                </div>
+
+                <!-- Video Playlist/Queue -->
+                <div class="video-playlist">
+                    <div class="playlist-header">
+                        <h4>Select Design Tour</h4>
+                        <span class="playlist-count">3 Videos Available</span>
+                    </div>
+                    
+                    <div class="playlist-items">
+                        
+                        <div class="playlist-item active" data-video-src="assets/Full Video.mp4" data-video-title="Full Home Design Walkthrough" data-video-desc="A complete virtual tour showing seamless cohesion across the foyer, living area, partition design, luxury false ceiling with cove lighting, custom modular kitchen, and modern wardrobes in the bedrooms." data-poster="assets/Living Room.webp" data-audio-src="assets/soothing-bgm.mp3">
+                            <div class="playlist-thumb">
+                                <img src="assets/Living Room.webp" alt="Full Walkthrough Thumbnail">
+                                <div class="thumb-play-indicator"><i class="fa-solid fa-play"></i></div>
+                            </div>
+                            <div class="playlist-info">
+                                <span class="playlist-tag">Featured</span>
+                                <h5 class="playlist-title">Full Home Walkthrough</h5>
+                                <span class="playlist-duration"><i class="fa-regular fa-clock"></i> 1:15 mins</span>
+                            </div>
+                        </div>
+
+                        <div class="playlist-item" data-video-src="assets/Entrance.mp4" data-video-title="Grand Foyer & Living Entrance Reveal" data-video-desc="Step inside the entrance showing a beautiful custom console unit, warm backlit paneling, a sleek decorative partition screen, and gorgeous accent styling that sets the tone for the entire residence." data-poster="assets/Entrance.mp4" data-audio-src="assets/soothing-bgm-entrance.mp3">
+                            <div class="playlist-thumb">
+                                <video src="assets/Entrance.mp4" muted preload="metadata"></video>
+                                <div class="thumb-play-indicator"><i class="fa-solid fa-play"></i></div>
+                            </div>
+                            <div class="playlist-info">
+                                <span class="playlist-tag">Foyer / Entry</span>
+                                <h5 class="playlist-title">Grand Foyer & Living Entrance</h5>
+                                <span class="playlist-duration"><i class="fa-regular fa-clock"></i> 0:45 mins</span>
+                            </div>
+                        </div>
+
+                        <div class="playlist-item" data-video-src="assets/Kitchen Video.mp4" data-video-title="Premium Modular Kitchen Walkthrough" data-video-desc="An inside look at our state-of-the-art kitchen design. Featuring soft-close anti-fingerprint laminates, custom quartz worktops, built-in high-end appliances, smart modular hardware, and accent under-cabinet LED bars." data-poster="assets/Kitchen.webp" data-audio-src="assets/soothing-bgm-kitchen.mp3">
+                            <div class="playlist-thumb">
+                                <img src="assets/Kitchen.webp" alt="Kitchen Video Thumbnail">
+                                <div class="thumb-play-indicator"><i class="fa-solid fa-play"></i></div>
+                            </div>
+                            <div class="playlist-info">
+                                <span class="playlist-tag">Modular Kitchen</span>
+                                <h5 class="playlist-title">Premium Modular Kitchen</h5>
+                                <span class="playlist-duration"><i class="fa-regular fa-clock"></i> 1:30 mins</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio & Photo Gallery Section -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">PROJECT PORTFOLIO</span>
+                <h2 class="section-title">Design Gallery: <span class="italic-serif">Real Spaces</span></h2>
+                <p class="section-desc">Take a visual tour of real project photos. Use the tags below to filter between different zones of a premium home configuration.</p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="gallery-filters">
+                <button class="filter-tab active" data-filter="all">All Projects</button>
+                <button class="filter-tab" data-filter="kitchen">Kitchens</button>
+                <button class="filter-tab" data-filter="living">Living Rooms</button>
+                <button class="filter-tab" data-filter="bedroom">Bedrooms</button>
+                <button class="filter-tab" data-filter="dining">Dining Areas</button>
+                <button class="filter-tab" data-filter="pooja">Pooja Units</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid" id="galleryGrid">
+                
+                <!-- Item 1 (Kitchen - kitchen.webp) -->
+                <div class="gallery-item" data-category="kitchen" data-title="Luxury Modular Kitchen with Quartz Island" data-desc="This premium design features high-gloss modular cabinets, pull-out storage, and an elegant breakfast counter bar styled with drop pendant lights." data-materials="High-gloss Acrylic, Carrara Quartz Countertop, Blum soft-close fittings" data-img="assets/Kitchen.webp">
+                    <div class="gallery-img-container">
+                        <img src="assets/Kitchen.webp" alt="Luxury Modular Kitchen" class="gallery-img">
+                        <div class="gallery-hover-overlay">
+                            <div class="gallery-icon-circle"><i class="fa-solid fa-expand"></i></div>
+                            <div class="gallery-hover-info">
+                                <h4>Premium Modular Kitchen</h4>
+                                <p>Acrylic Gloss finish & Quartz Countertops</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 (Kitchen - modular Kitchen.webp) -->
+                <div class="gallery-item" data-category="kitchen" data-title="Contemporary Seamless Cabinetry Kitchen" data-desc="A sleek linear design highlighting handle-less wood texture overhead cabinets combined with soft charcoal grey base elements." data-materials="Anti-scratch Laminate, Profile Handles, Under-cabinet lighting" data-img="assets/modular Kitchen.webp">
+                    <div class="gallery-img-container">
+                        <img src="assets/modular Kitchen.webp" alt="Modern Grey Kitchen" class="gallery-img">
+                        <div class="gallery-hover-overlay">
+                            <div class="gallery-icon-circle"><i class="fa-solid fa-expand"></i></div>
+                            <div class="gallery-hover-info">
+                                <h4>Contemporary Kitchen</h4>
+                                <p>Wood Grain & Matte Charcoal Grey Cabinets</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 (Bedroom - bedroom.webp) -->
+                <div class="gallery-item" data-category="bedroom" data-title="The Restful Sanctuary Master Bedroom" data-desc="A master bedroom curated for maximum relaxation, featuring a custom floor-to-ceiling headboard panel, floating side tables, and sliding glass wardrobes." data-materials="Premium Suede Fabric, Oak Veneer Panels, Tinted Profile Glass" data-img="assets/Bedroom.webp">
+                    <div class="gallery-img-container">
+                        <img src="assets/Bedroom.webp" alt="Master Bedroom" class="gallery-img">
+                        <div class="gallery-hover-overlay">
+                            <div class="gallery-icon-circle"><i class="fa-solid fa-expand"></i></div>
+                            <div class="gallery-hover-info">
+                                <h4>Bespoke Master Bedroom</h4>
+                                <p>Plush Upholstered Headboard & Veneer Panel</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 (Living - living room.webp) -->
+                <div class="gallery-item" data-category="living" data-title="Elegant Linear Accent Living Room" data-desc="This open-plan living layout is structured with custom layout seating, a marble-clad floating TV console, and beautiful cove lighting." data-materials="Emperor Marble Cladding, PU Polish Panel, Gold Metallic Trims" data-img="assets/Living Room.webp">
+                    <div class="gallery-img-container">
+                        <img src="assets/Living Room.webp" alt="Elegant Living Room" class="gallery-img">
+                        <div class="gallery-hover-overlay">
+                            <div class="gallery-icon-circle"><i class="fa-solid fa-expand"></i></div>
+                            <div class="gallery-hover-info">
+                                <h4>Elegant Accent Living Room</h4>
+                                <p>Marble TV Console & Architectural Cove Lighting</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5 (Dining - dinning.webp) -->
+                <div class="gallery-item" data-category="dining" data-title="Modern Scandinavian Dining Lounge" data-desc="A cozy yet luxury dining environment highlighting wooden table legs, custom structural wall moldings, and minimalist pendant lamps." data-materials="Solid Teakwood table, Custom Moldings, Brass Pendant Lights" data-img="assets/Dinning.webp">
+                    <div class="gallery-img-container">
+                        <img src="assets/Dinning.webp" alt="Scandinavian Dining Setup" class="gallery-img">
+                        <div class="gallery-hover-overlay">
+                            <div class="gallery-icon-circle"><i class="fa-solid fa-expand"></i></div>
+                            <div class="gallery-hover-info">
+                                <h4>Scandinavian Dining Space</h4>
+                                <p>Warm Teak Wood Table & Decorative Wall Trims</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 6 (Pooja - pooja unit.webp) -->
+                <div class="gallery-item" data-category="pooja" data-title="Sacred Wooden Pooja Mandir" data-desc="A custom compact home temple showcasing intricate backlit panels with leaf silhouettes, storage partitions, and warm bell hangers." data-materials="CNC Teakwood Board, Backlit Acrylic Plate, Brass Bells" data-img="assets/Pooja Unit.webp">
+                    <div class="gallery-img-container">
+                        <img src="assets/Pooja Unit.webp" alt="Compact Pooja Mandir" class="gallery-img">
+                        <div class="gallery-hover-overlay">
+                            <div class="gallery-icon-circle"><i class="fa-solid fa-expand"></i></div>
+                            <div class="gallery-hover-info">
+                                <h4>Traditional Pooja Mandir</h4>
+                                <p>CNC Cut Backlit Panels & Wood Storage Drawers</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 7 (Kitchen/Living - modern kitchen island lamp.webp) -->
+                <div class="gallery-item" data-category="kitchen" data-title="Minimalist Luxury Kitchen Lighting Detail" data-desc="A macro showcase of modern lighting design, demonstrating how spherical glass pendant lamps pair with overhead custom cabinets to highlight quartz countertops." data-materials="Smoked Glass Spheres, Warm Edison bulbs, Matt black support bars" data-img="assets/Modern kitchen island lamp.webp">
+                    <div class="gallery-img-container">
+                        <img src="assets/Modern kitchen island lamp.webp" alt="Kitchen Pendant Lamps" class="gallery-img">
+                        <div class="gallery-hover-overlay">
+                            <div class="gallery-icon-circle"><i class="fa-solid fa-expand"></i></div>
+                            <div class="gallery-hover-info">
+                                <h4>Modern Pendant Lighting</h4>
+                                <p>Smoked Glass Spherical Lamps & Accent Bulbs</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 8 (Living/Ceiling - wall pic.webp) -->
+                <div class="gallery-item" data-category="living" data-title="Textured Accent Wall & Cove Ceiling Integration" data-desc="This master living wall features vertical fluted slats in oak veneer, custom painted plaster, and continuous LED strip illumination." data-materials="Fluted MDF panels, Charcoal-textured Wallpaper, Cove LEDs" data-img="assets/Wall pic.webp">
+                    <div class="gallery-img-container">
+                        <img src="assets/Wall pic.webp" alt="Accent Wall Design" class="gallery-img">
+                        <div class="gallery-hover-overlay">
+                            <div class="gallery-icon-circle"><i class="fa-solid fa-expand"></i></div>
+                            <div class="gallery-hover-info">
+                                <h4>Fluted Accent Wall & Cove</h4>
+                                <p>Vertical Oak Slats & LED Floating Panel</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us (indoorspace Difference) -->
+    <section class="benefits-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">THE INDOORSPACE DIFFERENCE</span>
+                <h2 class="section-title">Design Execution, <span class="italic-serif">Perfected</span></h2>
+                <p class="section-desc">We combine creative architectural artistry with a solid manufacturing pipeline to deliver homes hassle-free.</p>
+            </div>
+
+            <div class="benefits-grid">
+                
+                <div class="benefit-card scroll-reveal">
+                    <div class="benefit-icon-wrapper">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <h3>45-Day Delivery</h3>
+                    <p>Get into your dream house in just 45 days. If we delay, we pay you rent for every single day.</p>
+                </div>
+
+                <div class="benefit-card scroll-reveal">
+                    <div class="benefit-icon-wrapper">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3>10-Year Warranty</h3>
+                    <p>Complete peace of mind with a decade-long warranty covering all our modular cabinetry systems.</p>
+                </div>
+
+                <div class="benefit-card scroll-reveal">
+                    <div class="benefit-icon-wrapper">
+                        <i class="fa-solid fa-clipboard-check"></i>
+                    </div>
+                    <h3>148 Quality Checks</h3>
+                    <p>Every modular unit undergoes rigorous loading, chemical, moisture, and alignment checks before install.</p>
+                </div>
+
+                <div class="benefit-card scroll-reveal">
+                    <div class="benefit-icon-wrapper">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3>3D VR Experience</h3>
+                    <p>Walk through your exact home design virtually before we spin a single screw on site.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Budget Estimator & Consultation Form -->
+    <section class="consultation-section" id="consultation">
+        <div class="container">
+            <div class="consultation-layout">
+                
+                <!-- Left Info & Budget Estimator -->
+                <div class="consultation-info">
+                    <span class="section-subtitle invert">TAILORED QUOTES</span>
+                    <h2 class="section-title text-white">Let's Craft Your <br><span class="italic-serif text-gold">Dream Space</span></h2>
+                    <p class="text-gray">Take the first step towards a breathtaking home. Talk to our designers, view material catalogs in our studio, and receive a detailed layout estimate.</p>
+                    
+                    <!-- Budget Estimator Tool -->
+                    <div class="budget-estimator-card">
+                        <h4 class="estimator-title"><i class="fa-solid fa-calculator text-gold"></i> Live Budget Estimator</h4>
+                        <p class="estimator-desc">Select your requirements to see an instant luxury estimate:</p>
+                        
+                        <div class="estimator-step">
+                            <label>1. Scope of Work:</label>
+                            <div class="estimator-options" id="estimatorScope">
+                                <button class="est-opt active" data-multiplier="1">Full Home (BHK)</button>
+                                <button class="est-opt" data-multiplier="0.4">Only Kitchen</button>
+                                <button class="est-opt" data-multiplier="0.3">Living Room</button>
+                            </div>
+                        </div>
+
+                        <div class="estimator-step" id="bhkSizeContainer">
+                            <label>2. Home Configuration:</label>
+                            <div class="estimator-options" id="estimatorBhk">
+                                <button class="est-opt" data-base="450000">1 BHK</button>
+                                <button class="est-opt active" data-base="750000">2 BHK</button>
+                                <button class="est-opt" data-base="1100000">3 BHK</button>
+                                <button class="est-opt" data-base="1600000">4 BHK / Villa</button>
+                            </div>
+                        </div>
+
+                        <div class="estimator-step">
+                            <label>3. Quality Tier:</label>
+                            <div class="estimator-options" id="estimatorTier">
+                                <button class="est-opt" data-factor="1">Essential <span class="est-tier-info">(Laminate)</span></button>
+                                <button class="est-opt active" data-factor="1.4">Premium <span class="est-tier-info">(Acrylic)</span></button>
+                                <button class="est-opt" data-factor="1.9">Elite Luxury <span class="est-tier-info">(Glass/Veneer)</span></button>
+                            </div>
+                        </div>
+
+                        <div class="estimator-result">
+                            <span class="result-label">Estimated Design Budget:</span>
+                            <div class="result-price" id="estimatedPrice">₹ 10,50,000 - ₹ 12,00,000</div>
+                            <span class="result-note">*Includes design fees, modular cabinetry, ceilings, and lighting execution.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Form Wizard -->
+                <div class="consultation-form-container">
+                    <form class="consultation-form" id="consultationForm">
+                        <h3 class="form-title">Book Free Design Consultation</h3>
+                        <p class="form-subtitle">Fill out the form below to lock in this estimate and speak with a senior designer.</p>
+                        
+                        <div class="form-group">
+                            <label for="formName" class="form-label">Full Name</label>
+                            <div class="input-wrapper">
+                                <i class="fa-regular fa-user input-icon"></i>
+                                <input type="text" id="formName" class="form-input" placeholder="e.g. Rahul Sharma" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="formEmail" class="form-label">Email Address</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-envelope input-icon"></i>
+                                    <input type="email" id="formEmail" class="form-input" placeholder="e.g. rahul@gmail.com" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="formPhone" class="form-label">Phone Number</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-phone input-icon"></i>
+                                    <input type="tel" id="formPhone" class="form-input" placeholder="e.g. +91 98765 43210" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="formCity" class="form-label">Your City</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-location-dot input-icon"></i>
+                                    <select id="formCity" class="form-input select-input" required>
+                                        <option value="" disabled selected>Select your city</option>
+                                        <option value="Bengaluru">Bengaluru</option>
+                                        <option value="Mumbai">Mumbai</option>
+                                        <option value="Delhi NCR">Delhi NCR</option>
+                                        <option value="Pune">Pune</option>
+                                        <option value="Hyderabad">Hyderabad</option>
+                                        <option value="Chennai">Chennai</option>
+                                        <option value="Kolkata">Kolkata</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="formTimeline" class="form-label">Possession Timeline</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-calendar input-icon"></i>
+                                    <select id="formTimeline" class="form-input select-input" required>
+                                        <option value="" disabled selected>Select timeline</option>
+                                        <option value="Immediate">Immediate (0-1 Month)</option>
+                                        <option value="1 to 3 Months">1 to 3 Months</option>
+                                        <option value="3 to 6 Months">3 to 6 Months</option>
+                                        <option value="More than 6 months">More than 6 months</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="formMessage" class="form-label">Requirements / Message (Optional)</label>
+                            <div class="input-wrapper">
+                                <i class="fa-regular fa-message input-icon textarea-icon"></i>
+                                <textarea id="formMessage" class="form-input form-textarea" placeholder="Tell us about your space (e.g. modular kitchen and false ceiling for 3BHK flat in Bengaluru...)"></textarea>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block btn-lg" id="submitBtn">
+                            Submit Consultation Request <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    
+                    <!-- Form Success Message -->
+                    <div class="form-success-card" id="formSuccessCard">
+                        <div class="success-icon-circle">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+                        <h3>Request Received!</h3>
+                        <p>Thank you, <strong id="successUserName">Name</strong>. Your estimate of <strong id="successUserPrice">₹ 10.5L - 12L</strong> and consultation request have been logged.</p>
+                        <p class="success-subtext">A senior design specialist from our <span id="successUserCity">City</span> studio will contact you via phone within 2 hours to coordinate a showroom visit.</p>
+                        <button class="btn btn-secondary" id="resetFormBtn">Close & Go Back</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    
+                    <!-- Col 1: Brand -->
+                    <div class="footer-col brand-col">
+                        <div class="footer-logo">
+                            <img src="assets/BG Logo.webp" alt="indoorspace logo" class="footer-logo-img">
+                            <span class="footer-logo-text">indoorspace</span>
+                        </div>
+                        <p class="footer-brand-desc">indoorspace interiors offers award-winning end-to-end interior architectural design and modular manufacturing services, bringing quiet luxury to modern Indian homes.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-link" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                            <a href="#" class="social-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Col 2: Services -->
+                    <div class="footer-col">
+                        <h4 class="footer-title">Our Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="#gallery?filter=kitchen">Modular Kitchen Designs</a></li>
+                            <li><a href="#gallery?filter=bedroom">Wardrobes & Bedroom Design</a></li>
+                            <li><a href="#gallery?filter=living">Living & Foyer Areas</a></li>
+                            <li><a href="#magazine?filter=ceiling">False Ceiling & Lighting</a></li>
+                            <li><a href="#gallery?filter=pooja">Pooja Rooms</a></li>
+                            <li><a href="#gallery?filter=dining">Custom Dining & Bar Units</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Col 3: Support -->
+                    <div class="footer-col">
+                        <h4 class="footer-title">Resources & Info</h4>
+                        <ul class="footer-links">
+                            <li><a href="#magazine">Inspiration Magazine</a></li>
+                            <li><a href="#tours">Video Walkthroughs</a></li>
+                            <li><a href="#">Showrooms & Studios</a></li>
+                            <li><a href="#">Quality Standards</a></li>
+                            <li><a href="#">Warranty Details</a></li>
+                            <li><a href="#">Careers at indoorspace</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Col 4: Contact -->
+                    <div class="footer-col contact-col">
+                        <h4 class="footer-title">Contact Us</h4>
+                        <ul class="footer-contact-info">
+                            <li>
+                                <i class="fa-solid fa-phone"></i>
+                                <div>
+                                    <span class="info-label">Call Us</span>
+                                    <span class="info-val"><a href="tel:+919964368881" style="color: inherit; text-decoration: none;">+91 9964368881</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-envelope"></i>
+                                <div>
+                                    <span class="info-label">Email Support</span>
+                                    <span class="info-val"><a href="mailto:indoor.space@yahoo.com" style="color: inherit; text-decoration: none;">indoor.space@yahoo.com</a></span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-map-pin"></i>
+                                <div>
+                                    <span class="info-label">Head Studio</span>
+                                    <span class="info-val">#106 SAS Swaroop, 1st Cross Sunshine layout, TC Palya, Bangalore 560036</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-layout">
+                <p class="copyright-text">&copy; 2026 indoorspace interiors Private Limited. All rights reserved.</p>
+                <ul class="footer-bottom-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Refer & Earn</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Lightbox Modal (For Portfolio Images and Magazine articles) -->
+    <div class="details-modal" id="detailsModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content-card">
+            <button class="modal-close" id="modalClose" aria-label="Close Modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-layout">
+                <!-- Modal Left: Media/Image -->
+                <div class="modal-media-pane">
+                    <img src="" alt="Active Modal Image" id="modalActiveImg">
+                </div>
+                <!-- Modal Right: Content -->
+                <div class="modal-text-pane">
+                    <div class="modal-header-section">
+                        <span class="modal-tag" id="modalTag">Category</span>
+                        <h3 class="modal-title" id="modalTitle">Project Title</h3>
+                    </div>
+                    <div class="modal-body-section" id="modalBody">
+                        <!-- Filled by JS -->
+                        <p id="modalDesc">Project description goes here...</p>
+                        <div class="modal-spec-box" id="modalSpecsBox">
+                            <h5>Material Specifications</h5>
+                            <ul id="modalSpecsList">
+                                <li>Materials</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="modal-footer-section">
+                        <button class="btn btn-primary modal-action-btn" id="modalActionBtn">Inquire About This Look</button>
+                        <span class="modal-guarantee"><i class="fa-solid fa-shield-halved"></i> Covered by 10-Yr Warranty</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="index.js"></script>
+</body>
+</html>
